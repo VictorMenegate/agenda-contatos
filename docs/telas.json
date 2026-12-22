@@ -1,0 +1,7 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "duplicados", "rota": "/duplicados" },
+  { "nome": "mesclar", "rota": "/duplicados/1/2" },
+  { "nome": "importar", "rota": "/importar?exemplo=1" },
+  { "nome": "privacidade", "rota": "/privacidade?q=abigail.prado@example.com" }
+] }
